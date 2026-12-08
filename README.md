@@ -1,8 +1,6 @@
 # com.ss.android.ugc.awy
 
 > **Gemini 4 Neon 一把梭！**
->
-> 一条提示词，一个对话，完成一轮 Android APK 逆向分析实验。
 
 ## 项目简介
 
